@@ -6,11 +6,11 @@ This directory provides a five-stage workflow using the C Jacobi solver. The sou
 
 | Stage | Goal |
 | --- | --- |
-| [1.ref](1.ref/) | Uninstrumented strong-scaling reference |
-| [2.instrument](2.instrument/) | Compiler and MPI instrumentation; unfiltered profile |
-| [3.focus](3.focus/) | Profile with user-defined regions |
-| [4.trace](4.trace/) | Profile, OTF2 trace and Scalasca analysis |
-| [5.serialization](5.serialization/) | The same analysis with nonblocking halo exchange |
+| [1.ref](C/1.ref/) | Uninstrumented strong-scaling reference |
+| [2.instrument](C/2.instrument/) | Compiler and MPI instrumentation; unfiltered profile |
+| [3.focus](C/3.focus/) | Profile with user-defined regions |
+| [4.trace](C/4.trace/) | Profile, OTF2 trace and Scalasca analysis |
+| [5.serialization](C/5.serialization/) | The same analysis with nonblocking halo exchange |
 
 Every stage contains its own complete C sources and headers: `arraymalloc`, `boundary`, `cfd`, `cfdio` and `jacobi`, together with a standalone Makefile and `submit.slurm`. 
 
