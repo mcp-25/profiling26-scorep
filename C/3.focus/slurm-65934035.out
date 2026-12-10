@@ -1,0 +1,232 @@
+Loading scorep/8.3--intel-oneapi-mpi--2021.10.0--intel--2021.10.0
+  Loading requirement: binutils/2.41 cubelib/4.8.2-if6ss4d
+    cubew/4.8.2--intel--2021.10.0-eiohiqf intel-oneapi-mpi/2021.10.0
+    opari2/2.0.6--intel--2021.10.0-idt6rj5 otf2/3.0--intel--2021.10.0-qbjryvu
+    papi/7.1.0--intel--2021.10.0-7thkswu pdt/3.25.1--intel--2021.10.0-qchfg3d
+    intel-oneapi-compilers/2023.2.1
+make: Nothing to be done for 'all'.
+S=C=A=N: Warning: no "scorep_" prefix for experiment archive name "scorep-65934035-1"
+S=C=A=N: Scalasca 2.6.1 runtime summarization
+S=C=A=N: ./scorep-65934035-1 experiment archive
+S=C=A=N: Wed Dec  2 15:52:36 2026: Collect start
+/usr/bin/srun --cpu-bind=cores --cpus-per-task=2 -n 1 ./exe 4 20000
+Scale Factor = 4, iterations = 20000, tolerance= 1e-12
+Irrotational flow
+Running CFD on 128 x 384 grid using 1 process(es) 
+
+Starting main loop...
+
+Completed iteration 1000, error = 0.00114293
+Completed iteration 2000, error = 0.000589617
+Completed iteration 3000, error = 0.000375816
+Completed iteration 4000, error = 0.000263339
+Completed iteration 5000, error = 0.000194276
+Completed iteration 6000, error = 0.000147793
+Completed iteration 7000, error = 0.000114691
+Completed iteration 8000, error = 9.02506e-05
+Completed iteration 9000, error = 7.1759e-05
+Completed iteration 10000, error = 5.75209e-05
+Completed iteration 11000, error = 4.64115e-05
+Completed iteration 12000, error = 3.76521e-05
+Completed iteration 13000, error = 3.06868e-05
+Completed iteration 14000, error = 2.5109e-05
+Completed iteration 15000, error = 2.06155e-05
+Completed iteration 16000, error = 1.6977e-05
+Completed iteration 17000, error = 1.40179e-05
+Completed iteration 18000, error = 1.16019e-05
+Completed iteration 19000, error = 9.62265e-06
+Completed iteration 20000, error = 7.99627e-06
+
+... finished
+After 20000 iterations, the error is 7.99627e-06
+Time for 20000 iterations was 1.38813 seconds
+Each iteration took 6.94065e-05 seconds
+
+
+Writing data files ...
+... done!
+
+Written gnuplot script 'cfd.plt'
+... finished
+S=C=A=N: Wed Dec  2 15:52:40 2026: Collect done (status=0) 4s
+S=C=A=N: ./scorep-65934035-1 complete.
+S=C=A=N: Warning: no "scorep_" prefix for experiment archive name "scorep-65934035-2"
+S=C=A=N: Scalasca 2.6.1 runtime summarization
+S=C=A=N: ./scorep-65934035-2 experiment archive
+S=C=A=N: Wed Dec  2 15:52:40 2026: Collect start
+/usr/bin/srun --cpu-bind=cores --cpus-per-task=2 -n 2 ./exe 4 20000
+Scale Factor = 4, iterations = 20000, tolerance= 1e-12
+Irrotational flow
+Running CFD on 128 x 384 grid using 2 process(es) 
+
+Starting main loop...
+
+Completed iteration 1000, error = 0.00114293
+Completed iteration 2000, error = 0.000589617
+Completed iteration 3000, error = 0.000375816
+Completed iteration 4000, error = 0.000263339
+Completed iteration 5000, error = 0.000194276
+Completed iteration 6000, error = 0.000147793
+Completed iteration 7000, error = 0.000114691
+Completed iteration 8000, error = 9.02506e-05
+Completed iteration 9000, error = 7.1759e-05
+Completed iteration 10000, error = 5.75209e-05
+Completed iteration 11000, error = 4.64115e-05
+Completed iteration 12000, error = 3.76521e-05
+Completed iteration 13000, error = 3.06868e-05
+Completed iteration 14000, error = 2.5109e-05
+Completed iteration 15000, error = 2.06155e-05
+Completed iteration 16000, error = 1.6977e-05
+Completed iteration 17000, error = 1.40179e-05
+Completed iteration 18000, error = 1.16019e-05
+Completed iteration 19000, error = 9.62265e-06
+Completed iteration 20000, error = 7.99627e-06
+
+... finished
+After 20000 iterations, the error is 7.99627e-06
+Time for 20000 iterations was 0.615227 seconds
+Each iteration took 3.07613e-05 seconds
+
+
+Writing data files ...
+... done!
+
+Written gnuplot script 'cfd.plt'
+... finished
+S=C=A=N: Wed Dec  2 15:52:44 2026: Collect done (status=0) 4s
+S=C=A=N: ./scorep-65934035-2 complete.
+S=C=A=N: Warning: no "scorep_" prefix for experiment archive name "scorep-65934035-4"
+S=C=A=N: Scalasca 2.6.1 runtime summarization
+S=C=A=N: ./scorep-65934035-4 experiment archive
+S=C=A=N: Wed Dec  2 15:52:44 2026: Collect start
+/usr/bin/srun --cpu-bind=cores --cpus-per-task=2 -n 4 ./exe 4 20000
+Scale Factor = 4, iterations = 20000, tolerance= 1e-12
+Irrotational flow
+Running CFD on 128 x 384 grid using 4 process(es) 
+
+Starting main loop...
+
+Completed iteration 1000, error = 0.00114293
+Completed iteration 2000, error = 0.000589617
+Completed iteration 3000, error = 0.000375816
+Completed iteration 4000, error = 0.000263339
+Completed iteration 5000, error = 0.000194276
+Completed iteration 6000, error = 0.000147793
+Completed iteration 7000, error = 0.000114691
+Completed iteration 8000, error = 9.02506e-05
+Completed iteration 9000, error = 7.1759e-05
+Completed iteration 10000, error = 5.75209e-05
+Completed iteration 11000, error = 4.64115e-05
+Completed iteration 12000, error = 3.76521e-05
+Completed iteration 13000, error = 3.06868e-05
+Completed iteration 14000, error = 2.5109e-05
+Completed iteration 15000, error = 2.06155e-05
+Completed iteration 16000, error = 1.6977e-05
+Completed iteration 17000, error = 1.40179e-05
+Completed iteration 18000, error = 1.16019e-05
+Completed iteration 19000, error = 9.62265e-06
+Completed iteration 20000, error = 7.99627e-06
+
+... finished
+After 20000 iterations, the error is 7.99627e-06
+Time for 20000 iterations was 0.386306 seconds
+Each iteration took 1.93153e-05 seconds
+
+
+Writing data files ...
+... done!
+
+Written gnuplot script 'cfd.plt'
+... finished
+S=C=A=N: Wed Dec  2 15:52:46 2026: Collect done (status=0) 2s
+S=C=A=N: ./scorep-65934035-4 complete.
+S=C=A=N: Warning: no "scorep_" prefix for experiment archive name "scorep-65934035-8"
+S=C=A=N: Scalasca 2.6.1 runtime summarization
+S=C=A=N: ./scorep-65934035-8 experiment archive
+S=C=A=N: Wed Dec  2 15:52:47 2026: Collect start
+/usr/bin/srun --cpu-bind=cores --cpus-per-task=2 -n 8 ./exe 4 20000
+Scale Factor = 4, iterations = 20000, tolerance= 1e-12
+Irrotational flow
+Running CFD on 128 x 384 grid using 8 process(es) 
+
+Starting main loop...
+
+Completed iteration 1000, error = 0.00114293
+Completed iteration 2000, error = 0.000589617
+Completed iteration 3000, error = 0.000375816
+Completed iteration 4000, error = 0.000263339
+Completed iteration 5000, error = 0.000194276
+Completed iteration 6000, error = 0.000147793
+Completed iteration 7000, error = 0.000114691
+Completed iteration 8000, error = 9.02506e-05
+Completed iteration 9000, error = 7.1759e-05
+Completed iteration 10000, error = 5.75209e-05
+Completed iteration 11000, error = 4.64115e-05
+Completed iteration 12000, error = 3.76521e-05
+Completed iteration 13000, error = 3.06868e-05
+Completed iteration 14000, error = 2.5109e-05
+Completed iteration 15000, error = 2.06155e-05
+Completed iteration 16000, error = 1.6977e-05
+Completed iteration 17000, error = 1.40179e-05
+Completed iteration 18000, error = 1.16019e-05
+Completed iteration 19000, error = 9.62265e-06
+Completed iteration 20000, error = 7.99627e-06
+
+... finished
+After 20000 iterations, the error is 7.99627e-06
+Time for 20000 iterations was 0.33269 seconds
+Each iteration took 1.66345e-05 seconds
+
+
+Writing data files ...
+... done!
+
+Written gnuplot script 'cfd.plt'
+... finished
+S=C=A=N: Wed Dec  2 15:52:51 2026: Collect done (status=0) 4s
+S=C=A=N: ./scorep-65934035-8 complete.
+S=C=A=N: Warning: no "scorep_" prefix for experiment archive name "scorep-65934035-16"
+S=C=A=N: Scalasca 2.6.1 runtime summarization
+S=C=A=N: ./scorep-65934035-16 experiment archive
+S=C=A=N: Wed Dec  2 15:52:51 2026: Collect start
+/usr/bin/srun --cpu-bind=cores --cpus-per-task=2 -n 16 ./exe 4 20000
+Scale Factor = 4, iterations = 20000, tolerance= 1e-12
+Irrotational flow
+Running CFD on 128 x 384 grid using 16 process(es) 
+
+Starting main loop...
+
+Completed iteration 1000, error = 0.00114293
+Completed iteration 2000, error = 0.000589617
+Completed iteration 3000, error = 0.000375816
+Completed iteration 4000, error = 0.000263339
+Completed iteration 5000, error = 0.000194276
+Completed iteration 6000, error = 0.000147793
+Completed iteration 7000, error = 0.000114691
+Completed iteration 8000, error = 9.02506e-05
+Completed iteration 9000, error = 7.1759e-05
+Completed iteration 10000, error = 5.75209e-05
+Completed iteration 11000, error = 4.64115e-05
+Completed iteration 12000, error = 3.76521e-05
+Completed iteration 13000, error = 3.06868e-05
+Completed iteration 14000, error = 2.5109e-05
+Completed iteration 15000, error = 2.06155e-05
+Completed iteration 16000, error = 1.6977e-05
+Completed iteration 17000, error = 1.40179e-05
+Completed iteration 18000, error = 1.16019e-05
+Completed iteration 19000, error = 9.62265e-06
+Completed iteration 20000, error = 7.99627e-06
+
+... finished
+After 20000 iterations, the error is 7.99627e-06
+Time for 20000 iterations was 0.446501 seconds
+Each iteration took 2.23251e-05 seconds
+
+
+Writing data files ...
+... done!
+
+Written gnuplot script 'cfd.plt'
+... finished
+S=C=A=N: Wed Dec  2 15:52:53 2026: Collect done (status=0) 2s
+S=C=A=N: ./scorep-65934035-16 complete.

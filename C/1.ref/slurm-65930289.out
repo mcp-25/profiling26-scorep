@@ -1,0 +1,677 @@
+Loading scorep/8.3--intel-oneapi-mpi--2021.10.0--intel--2021.10.0
+  Loading requirement: binutils/2.41 cubelib/4.8.2-if6ss4d
+    cubew/4.8.2--intel--2021.10.0-eiohiqf intel-oneapi-mpi/2021.10.0
+    opari2/2.0.6--intel--2021.10.0-idt6rj5 otf2/3.0--intel--2021.10.0-qbjryvu
+    papi/7.1.0--intel--2021.10.0-7thkswu pdt/3.25.1--intel--2021.10.0-qchfg3d
+    intel-oneapi-compilers/2023.2.1
+make: Nothing to be done for 'all'.
+Scale Factor = 4, iterations = 200000, tolerance= 1e-12
+Irrotational flow
+Running CFD on 128 x 384 grid using 1 process(es) 
+
+Starting main loop...
+
+Completed iteration 1000, error = 0.00114293
+Completed iteration 2000, error = 0.000589617
+Completed iteration 3000, error = 0.000375816
+Completed iteration 4000, error = 0.000263339
+Completed iteration 5000, error = 0.000194276
+Completed iteration 6000, error = 0.000147793
+Completed iteration 7000, error = 0.000114691
+Completed iteration 8000, error = 9.02506e-05
+Completed iteration 9000, error = 7.1759e-05
+Completed iteration 10000, error = 5.75209e-05
+Completed iteration 11000, error = 4.64115e-05
+Completed iteration 12000, error = 3.76521e-05
+Completed iteration 13000, error = 3.06868e-05
+Completed iteration 14000, error = 2.5109e-05
+Completed iteration 15000, error = 2.06155e-05
+Completed iteration 16000, error = 1.6977e-05
+Completed iteration 17000, error = 1.40179e-05
+Completed iteration 18000, error = 1.16019e-05
+Completed iteration 19000, error = 9.62265e-06
+Completed iteration 20000, error = 7.99627e-06
+Completed iteration 21000, error = 6.65622e-06
+Completed iteration 22000, error = 5.54943e-06
+Completed iteration 23000, error = 4.63327e-06
+Completed iteration 24000, error = 3.8734e-06
+Completed iteration 25000, error = 3.24202e-06
+Completed iteration 26000, error = 2.71652e-06
+Completed iteration 27000, error = 2.27849e-06
+Completed iteration 28000, error = 1.91285e-06
+Completed iteration 29000, error = 1.60725e-06
+Completed iteration 30000, error = 1.35153e-06
+Completed iteration 31000, error = 1.13731e-06
+Completed iteration 32000, error = 9.57671e-07
+Completed iteration 33000, error = 8.06898e-07
+Completed iteration 34000, error = 6.8024e-07
+Completed iteration 35000, error = 5.73757e-07
+Completed iteration 36000, error = 4.84169e-07
+Completed iteration 37000, error = 4.08745e-07
+Completed iteration 38000, error = 3.45206e-07
+Completed iteration 39000, error = 2.9165e-07
+Completed iteration 40000, error = 2.46483e-07
+Completed iteration 41000, error = 2.08374e-07
+Completed iteration 42000, error = 1.76206e-07
+Completed iteration 43000, error = 1.49041e-07
+Completed iteration 44000, error = 1.26093e-07
+Completed iteration 45000, error = 1.067e-07
+Completed iteration 46000, error = 9.03073e-08
+Completed iteration 47000, error = 7.64462e-08
+Completed iteration 48000, error = 6.47229e-08
+Completed iteration 49000, error = 5.48052e-08
+Completed iteration 50000, error = 4.64133e-08
+Completed iteration 51000, error = 3.9311e-08
+Completed iteration 52000, error = 3.32991e-08
+Completed iteration 53000, error = 2.82094e-08
+Completed iteration 54000, error = 2.38998e-08
+Completed iteration 55000, error = 2.02502e-08
+Completed iteration 56000, error = 1.71592e-08
+Completed iteration 57000, error = 1.45409e-08
+Completed iteration 58000, error = 1.23229e-08
+Completed iteration 59000, error = 1.04438e-08
+Completed iteration 60000, error = 8.85169e-09
+Completed iteration 61000, error = 7.50262e-09
+Completed iteration 62000, error = 6.35942e-09
+Completed iteration 63000, error = 5.39061e-09
+Completed iteration 64000, error = 4.56954e-09
+Completed iteration 65000, error = 3.87365e-09
+Completed iteration 66000, error = 3.28383e-09
+Completed iteration 67000, error = 2.78388e-09
+Completed iteration 68000, error = 2.36011e-09
+Completed iteration 69000, error = 2.00088e-09
+Completed iteration 70000, error = 1.69636e-09
+Completed iteration 71000, error = 1.43821e-09
+Completed iteration 72000, error = 1.21937e-09
+Completed iteration 73000, error = 1.03384e-09
+Completed iteration 74000, error = 8.76544e-10
+Completed iteration 75000, error = 7.43192e-10
+Completed iteration 76000, error = 6.30134e-10
+Completed iteration 77000, error = 5.3428e-10
+Completed iteration 78000, error = 4.53011e-10
+Completed iteration 79000, error = 3.84106e-10
+Completed iteration 80000, error = 3.25684e-10
+Completed iteration 81000, error = 2.7615e-10
+Completed iteration 82000, error = 2.34151e-10
+Completed iteration 83000, error = 1.98541e-10
+Completed iteration 84000, error = 1.68347e-10
+Completed iteration 85000, error = 1.42745e-10
+Completed iteration 86000, error = 1.21037e-10
+Completed iteration 87000, error = 1.02631e-10
+Completed iteration 88000, error = 8.70244e-11
+Completed iteration 89000, error = 7.3791e-11
+Completed iteration 90000, error = 6.25701e-11
+Completed iteration 91000, error = 5.30556e-11
+Completed iteration 92000, error = 4.4988e-11
+Completed iteration 93000, error = 3.81473e-11
+Completed iteration 94000, error = 3.23467e-11
+Completed iteration 95000, error = 2.74283e-11
+Completed iteration 96000, error = 2.32577e-11
+Completed iteration 97000, error = 1.97213e-11
+Completed iteration 98000, error = 1.67226e-11
+Completed iteration 99000, error = 1.41799e-11
+Completed iteration 100000, error = 1.20239e-11
+Completed iteration 101000, error = 1.01957e-11
+Completed iteration 102000, error = 8.64542e-12
+Completed iteration 103000, error = 7.3309e-12
+Completed iteration 104000, error = 6.21625e-12
+Completed iteration 105000, error = 5.27109e-12
+Completed iteration 106000, error = 4.46964e-12
+Completed iteration 107000, error = 3.79004e-12
+Completed iteration 108000, error = 3.21378e-12
+Completed iteration 109000, error = 2.72514e-12
+Completed iteration 110000, error = 2.3108e-12
+Completed iteration 111000, error = 1.95945e-12
+Completed iteration 112000, error = 1.66153e-12
+Completed iteration 113000, error = 1.4089e-12
+Completed iteration 114000, error = 1.19468e-12
+Completed iteration 115000, error = 1.01304e-12
+Converged on iteration 115079
+
+... finished
+After 115079 iterations, the error is 9.99926e-13
+Time for 115079 iterations was 7.88144 seconds
+Each iteration took 6.84873e-05 seconds
+
+
+Writing data files ...
+... done!
+
+Written gnuplot script 'cfd.plt'
+... finished
+Scale Factor = 4, iterations = 200000, tolerance= 1e-12
+Irrotational flow
+Running CFD on 128 x 384 grid using 2 process(es) 
+
+Starting main loop...
+
+Completed iteration 1000, error = 0.00114293
+Completed iteration 2000, error = 0.000589617
+Completed iteration 3000, error = 0.000375816
+Completed iteration 4000, error = 0.000263339
+Completed iteration 5000, error = 0.000194276
+Completed iteration 6000, error = 0.000147793
+Completed iteration 7000, error = 0.000114691
+Completed iteration 8000, error = 9.02506e-05
+Completed iteration 9000, error = 7.1759e-05
+Completed iteration 10000, error = 5.75209e-05
+Completed iteration 11000, error = 4.64115e-05
+Completed iteration 12000, error = 3.76521e-05
+Completed iteration 13000, error = 3.06868e-05
+Completed iteration 14000, error = 2.5109e-05
+Completed iteration 15000, error = 2.06155e-05
+Completed iteration 16000, error = 1.6977e-05
+Completed iteration 17000, error = 1.40179e-05
+Completed iteration 18000, error = 1.16019e-05
+Completed iteration 19000, error = 9.62265e-06
+Completed iteration 20000, error = 7.99627e-06
+Completed iteration 21000, error = 6.65622e-06
+Completed iteration 22000, error = 5.54943e-06
+Completed iteration 23000, error = 4.63327e-06
+Completed iteration 24000, error = 3.8734e-06
+Completed iteration 25000, error = 3.24202e-06
+Completed iteration 26000, error = 2.71652e-06
+Completed iteration 27000, error = 2.27849e-06
+Completed iteration 28000, error = 1.91285e-06
+Completed iteration 29000, error = 1.60725e-06
+Completed iteration 30000, error = 1.35153e-06
+Completed iteration 31000, error = 1.13731e-06
+Completed iteration 32000, error = 9.57671e-07
+Completed iteration 33000, error = 8.06898e-07
+Completed iteration 34000, error = 6.8024e-07
+Completed iteration 35000, error = 5.73757e-07
+Completed iteration 36000, error = 4.84169e-07
+Completed iteration 37000, error = 4.08745e-07
+Completed iteration 38000, error = 3.45206e-07
+Completed iteration 39000, error = 2.9165e-07
+Completed iteration 40000, error = 2.46483e-07
+Completed iteration 41000, error = 2.08374e-07
+Completed iteration 42000, error = 1.76206e-07
+Completed iteration 43000, error = 1.49041e-07
+Completed iteration 44000, error = 1.26093e-07
+Completed iteration 45000, error = 1.067e-07
+Completed iteration 46000, error = 9.03073e-08
+Completed iteration 47000, error = 7.64462e-08
+Completed iteration 48000, error = 6.47229e-08
+Completed iteration 49000, error = 5.48052e-08
+Completed iteration 50000, error = 4.64133e-08
+Completed iteration 51000, error = 3.9311e-08
+Completed iteration 52000, error = 3.32991e-08
+Completed iteration 53000, error = 2.82094e-08
+Completed iteration 54000, error = 2.38998e-08
+Completed iteration 55000, error = 2.02502e-08
+Completed iteration 56000, error = 1.71592e-08
+Completed iteration 57000, error = 1.45409e-08
+Completed iteration 58000, error = 1.23229e-08
+Completed iteration 59000, error = 1.04438e-08
+Completed iteration 60000, error = 8.85169e-09
+Completed iteration 61000, error = 7.50262e-09
+Completed iteration 62000, error = 6.35942e-09
+Completed iteration 63000, error = 5.39061e-09
+Completed iteration 64000, error = 4.56954e-09
+Completed iteration 65000, error = 3.87365e-09
+Completed iteration 66000, error = 3.28383e-09
+Completed iteration 67000, error = 2.78388e-09
+Completed iteration 68000, error = 2.36011e-09
+Completed iteration 69000, error = 2.00088e-09
+Completed iteration 70000, error = 1.69636e-09
+Completed iteration 71000, error = 1.43821e-09
+Completed iteration 72000, error = 1.21937e-09
+Completed iteration 73000, error = 1.03384e-09
+Completed iteration 74000, error = 8.76544e-10
+Completed iteration 75000, error = 7.43192e-10
+Completed iteration 76000, error = 6.30134e-10
+Completed iteration 77000, error = 5.3428e-10
+Completed iteration 78000, error = 4.53011e-10
+Completed iteration 79000, error = 3.84106e-10
+Completed iteration 80000, error = 3.25684e-10
+Completed iteration 81000, error = 2.7615e-10
+Completed iteration 82000, error = 2.34151e-10
+Completed iteration 83000, error = 1.98541e-10
+Completed iteration 84000, error = 1.68347e-10
+Completed iteration 85000, error = 1.42745e-10
+Completed iteration 86000, error = 1.21037e-10
+Completed iteration 87000, error = 1.02631e-10
+Completed iteration 88000, error = 8.70244e-11
+Completed iteration 89000, error = 7.3791e-11
+Completed iteration 90000, error = 6.25701e-11
+Completed iteration 91000, error = 5.30556e-11
+Completed iteration 92000, error = 4.4988e-11
+Completed iteration 93000, error = 3.81473e-11
+Completed iteration 94000, error = 3.23467e-11
+Completed iteration 95000, error = 2.74283e-11
+Completed iteration 96000, error = 2.32577e-11
+Completed iteration 97000, error = 1.97213e-11
+Completed iteration 98000, error = 1.67226e-11
+Completed iteration 99000, error = 1.41799e-11
+Completed iteration 100000, error = 1.20239e-11
+Completed iteration 101000, error = 1.01957e-11
+Completed iteration 102000, error = 8.64542e-12
+Completed iteration 103000, error = 7.3309e-12
+Completed iteration 104000, error = 6.21625e-12
+Completed iteration 105000, error = 5.27109e-12
+Completed iteration 106000, error = 4.46964e-12
+Completed iteration 107000, error = 3.79004e-12
+Completed iteration 108000, error = 3.21378e-12
+Completed iteration 109000, error = 2.72514e-12
+Completed iteration 110000, error = 2.3108e-12
+Completed iteration 111000, error = 1.95945e-12
+Completed iteration 112000, error = 1.66153e-12
+Completed iteration 113000, error = 1.4089e-12
+Completed iteration 114000, error = 1.19468e-12
+Completed iteration 115000, error = 1.01304e-12
+Converged on iteration 115079
+
+... finished
+After 115079 iterations, the error is 9.99926e-13
+Time for 115079 iterations was 3.38929 seconds
+Each iteration took 2.94519e-05 seconds
+
+
+Writing data files ...
+... done!
+
+Written gnuplot script 'cfd.plt'
+... finished
+Scale Factor = 4, iterations = 200000, tolerance= 1e-12
+Irrotational flow
+Running CFD on 128 x 384 grid using 4 process(es) 
+
+Starting main loop...
+
+Completed iteration 1000, error = 0.00114293
+Completed iteration 2000, error = 0.000589617
+Completed iteration 3000, error = 0.000375816
+Completed iteration 4000, error = 0.000263339
+Completed iteration 5000, error = 0.000194276
+Completed iteration 6000, error = 0.000147793
+Completed iteration 7000, error = 0.000114691
+Completed iteration 8000, error = 9.02506e-05
+Completed iteration 9000, error = 7.1759e-05
+Completed iteration 10000, error = 5.75209e-05
+Completed iteration 11000, error = 4.64115e-05
+Completed iteration 12000, error = 3.76521e-05
+Completed iteration 13000, error = 3.06868e-05
+Completed iteration 14000, error = 2.5109e-05
+Completed iteration 15000, error = 2.06155e-05
+Completed iteration 16000, error = 1.6977e-05
+Completed iteration 17000, error = 1.40179e-05
+Completed iteration 18000, error = 1.16019e-05
+Completed iteration 19000, error = 9.62265e-06
+Completed iteration 20000, error = 7.99627e-06
+Completed iteration 21000, error = 6.65622e-06
+Completed iteration 22000, error = 5.54943e-06
+Completed iteration 23000, error = 4.63327e-06
+Completed iteration 24000, error = 3.8734e-06
+Completed iteration 25000, error = 3.24202e-06
+Completed iteration 26000, error = 2.71652e-06
+Completed iteration 27000, error = 2.27849e-06
+Completed iteration 28000, error = 1.91285e-06
+Completed iteration 29000, error = 1.60725e-06
+Completed iteration 30000, error = 1.35153e-06
+Completed iteration 31000, error = 1.13731e-06
+Completed iteration 32000, error = 9.57671e-07
+Completed iteration 33000, error = 8.06898e-07
+Completed iteration 34000, error = 6.8024e-07
+Completed iteration 35000, error = 5.73757e-07
+Completed iteration 36000, error = 4.84169e-07
+Completed iteration 37000, error = 4.08745e-07
+Completed iteration 38000, error = 3.45206e-07
+Completed iteration 39000, error = 2.9165e-07
+Completed iteration 40000, error = 2.46483e-07
+Completed iteration 41000, error = 2.08374e-07
+Completed iteration 42000, error = 1.76206e-07
+Completed iteration 43000, error = 1.49041e-07
+Completed iteration 44000, error = 1.26093e-07
+Completed iteration 45000, error = 1.067e-07
+Completed iteration 46000, error = 9.03073e-08
+Completed iteration 47000, error = 7.64462e-08
+Completed iteration 48000, error = 6.47229e-08
+Completed iteration 49000, error = 5.48052e-08
+Completed iteration 50000, error = 4.64133e-08
+Completed iteration 51000, error = 3.9311e-08
+Completed iteration 52000, error = 3.32991e-08
+Completed iteration 53000, error = 2.82094e-08
+Completed iteration 54000, error = 2.38998e-08
+Completed iteration 55000, error = 2.02502e-08
+Completed iteration 56000, error = 1.71592e-08
+Completed iteration 57000, error = 1.45409e-08
+Completed iteration 58000, error = 1.23229e-08
+Completed iteration 59000, error = 1.04438e-08
+Completed iteration 60000, error = 8.85169e-09
+Completed iteration 61000, error = 7.50262e-09
+Completed iteration 62000, error = 6.35942e-09
+Completed iteration 63000, error = 5.39061e-09
+Completed iteration 64000, error = 4.56954e-09
+Completed iteration 65000, error = 3.87365e-09
+Completed iteration 66000, error = 3.28383e-09
+Completed iteration 67000, error = 2.78388e-09
+Completed iteration 68000, error = 2.36011e-09
+Completed iteration 69000, error = 2.00088e-09
+Completed iteration 70000, error = 1.69636e-09
+Completed iteration 71000, error = 1.43821e-09
+Completed iteration 72000, error = 1.21937e-09
+Completed iteration 73000, error = 1.03384e-09
+Completed iteration 74000, error = 8.76544e-10
+Completed iteration 75000, error = 7.43192e-10
+Completed iteration 76000, error = 6.30134e-10
+Completed iteration 77000, error = 5.3428e-10
+Completed iteration 78000, error = 4.53011e-10
+Completed iteration 79000, error = 3.84106e-10
+Completed iteration 80000, error = 3.25684e-10
+Completed iteration 81000, error = 2.7615e-10
+Completed iteration 82000, error = 2.34151e-10
+Completed iteration 83000, error = 1.98541e-10
+Completed iteration 84000, error = 1.68347e-10
+Completed iteration 85000, error = 1.42745e-10
+Completed iteration 86000, error = 1.21037e-10
+Completed iteration 87000, error = 1.02631e-10
+Completed iteration 88000, error = 8.70244e-11
+Completed iteration 89000, error = 7.3791e-11
+Completed iteration 90000, error = 6.25701e-11
+Completed iteration 91000, error = 5.30556e-11
+Completed iteration 92000, error = 4.4988e-11
+Completed iteration 93000, error = 3.81473e-11
+Completed iteration 94000, error = 3.23467e-11
+Completed iteration 95000, error = 2.74283e-11
+Completed iteration 96000, error = 2.32577e-11
+Completed iteration 97000, error = 1.97213e-11
+Completed iteration 98000, error = 1.67226e-11
+Completed iteration 99000, error = 1.41799e-11
+Completed iteration 100000, error = 1.20239e-11
+Completed iteration 101000, error = 1.01957e-11
+Completed iteration 102000, error = 8.64542e-12
+Completed iteration 103000, error = 7.3309e-12
+Completed iteration 104000, error = 6.21625e-12
+Completed iteration 105000, error = 5.27109e-12
+Completed iteration 106000, error = 4.46964e-12
+Completed iteration 107000, error = 3.79004e-12
+Completed iteration 108000, error = 3.21378e-12
+Completed iteration 109000, error = 2.72514e-12
+Completed iteration 110000, error = 2.3108e-12
+Completed iteration 111000, error = 1.95945e-12
+Completed iteration 112000, error = 1.66153e-12
+Completed iteration 113000, error = 1.4089e-12
+Completed iteration 114000, error = 1.19468e-12
+Completed iteration 115000, error = 1.01304e-12
+Converged on iteration 115079
+
+... finished
+After 115079 iterations, the error is 9.99926e-13
+Time for 115079 iterations was 2.00252 seconds
+Each iteration took 1.74013e-05 seconds
+
+
+Writing data files ...
+... done!
+
+Written gnuplot script 'cfd.plt'
+... finished
+Scale Factor = 4, iterations = 200000, tolerance= 1e-12
+Irrotational flow
+Running CFD on 128 x 384 grid using 8 process(es) 
+
+Starting main loop...
+
+Completed iteration 1000, error = 0.00114293
+Completed iteration 2000, error = 0.000589617
+Completed iteration 3000, error = 0.000375816
+Completed iteration 4000, error = 0.000263339
+Completed iteration 5000, error = 0.000194276
+Completed iteration 6000, error = 0.000147793
+Completed iteration 7000, error = 0.000114691
+Completed iteration 8000, error = 9.02506e-05
+Completed iteration 9000, error = 7.1759e-05
+Completed iteration 10000, error = 5.75209e-05
+Completed iteration 11000, error = 4.64115e-05
+Completed iteration 12000, error = 3.76521e-05
+Completed iteration 13000, error = 3.06868e-05
+Completed iteration 14000, error = 2.5109e-05
+Completed iteration 15000, error = 2.06155e-05
+Completed iteration 16000, error = 1.6977e-05
+Completed iteration 17000, error = 1.40179e-05
+Completed iteration 18000, error = 1.16019e-05
+Completed iteration 19000, error = 9.62265e-06
+Completed iteration 20000, error = 7.99627e-06
+Completed iteration 21000, error = 6.65622e-06
+Completed iteration 22000, error = 5.54943e-06
+Completed iteration 23000, error = 4.63327e-06
+Completed iteration 24000, error = 3.8734e-06
+Completed iteration 25000, error = 3.24202e-06
+Completed iteration 26000, error = 2.71652e-06
+Completed iteration 27000, error = 2.27849e-06
+Completed iteration 28000, error = 1.91285e-06
+Completed iteration 29000, error = 1.60725e-06
+Completed iteration 30000, error = 1.35153e-06
+Completed iteration 31000, error = 1.13731e-06
+Completed iteration 32000, error = 9.57671e-07
+Completed iteration 33000, error = 8.06898e-07
+Completed iteration 34000, error = 6.8024e-07
+Completed iteration 35000, error = 5.73757e-07
+Completed iteration 36000, error = 4.84169e-07
+Completed iteration 37000, error = 4.08745e-07
+Completed iteration 38000, error = 3.45206e-07
+Completed iteration 39000, error = 2.9165e-07
+Completed iteration 40000, error = 2.46483e-07
+Completed iteration 41000, error = 2.08374e-07
+Completed iteration 42000, error = 1.76206e-07
+Completed iteration 43000, error = 1.49041e-07
+Completed iteration 44000, error = 1.26093e-07
+Completed iteration 45000, error = 1.067e-07
+Completed iteration 46000, error = 9.03073e-08
+Completed iteration 47000, error = 7.64462e-08
+Completed iteration 48000, error = 6.47229e-08
+Completed iteration 49000, error = 5.48052e-08
+Completed iteration 50000, error = 4.64133e-08
+Completed iteration 51000, error = 3.9311e-08
+Completed iteration 52000, error = 3.32991e-08
+Completed iteration 53000, error = 2.82094e-08
+Completed iteration 54000, error = 2.38998e-08
+Completed iteration 55000, error = 2.02502e-08
+Completed iteration 56000, error = 1.71592e-08
+Completed iteration 57000, error = 1.45409e-08
+Completed iteration 58000, error = 1.23229e-08
+Completed iteration 59000, error = 1.04438e-08
+Completed iteration 60000, error = 8.85169e-09
+Completed iteration 61000, error = 7.50262e-09
+Completed iteration 62000, error = 6.35942e-09
+Completed iteration 63000, error = 5.39061e-09
+Completed iteration 64000, error = 4.56954e-09
+Completed iteration 65000, error = 3.87365e-09
+Completed iteration 66000, error = 3.28383e-09
+Completed iteration 67000, error = 2.78388e-09
+Completed iteration 68000, error = 2.36011e-09
+Completed iteration 69000, error = 2.00088e-09
+Completed iteration 70000, error = 1.69636e-09
+Completed iteration 71000, error = 1.43821e-09
+Completed iteration 72000, error = 1.21937e-09
+Completed iteration 73000, error = 1.03384e-09
+Completed iteration 74000, error = 8.76544e-10
+Completed iteration 75000, error = 7.43192e-10
+Completed iteration 76000, error = 6.30134e-10
+Completed iteration 77000, error = 5.3428e-10
+Completed iteration 78000, error = 4.53011e-10
+Completed iteration 79000, error = 3.84106e-10
+Completed iteration 80000, error = 3.25684e-10
+Completed iteration 81000, error = 2.7615e-10
+Completed iteration 82000, error = 2.34151e-10
+Completed iteration 83000, error = 1.98541e-10
+Completed iteration 84000, error = 1.68347e-10
+Completed iteration 85000, error = 1.42745e-10
+Completed iteration 86000, error = 1.21037e-10
+Completed iteration 87000, error = 1.02631e-10
+Completed iteration 88000, error = 8.70244e-11
+Completed iteration 89000, error = 7.3791e-11
+Completed iteration 90000, error = 6.25701e-11
+Completed iteration 91000, error = 5.30556e-11
+Completed iteration 92000, error = 4.4988e-11
+Completed iteration 93000, error = 3.81473e-11
+Completed iteration 94000, error = 3.23467e-11
+Completed iteration 95000, error = 2.74283e-11
+Completed iteration 96000, error = 2.32577e-11
+Completed iteration 97000, error = 1.97213e-11
+Completed iteration 98000, error = 1.67226e-11
+Completed iteration 99000, error = 1.41799e-11
+Completed iteration 100000, error = 1.20239e-11
+Completed iteration 101000, error = 1.01957e-11
+Completed iteration 102000, error = 8.64542e-12
+Completed iteration 103000, error = 7.3309e-12
+Completed iteration 104000, error = 6.21625e-12
+Completed iteration 105000, error = 5.27109e-12
+Completed iteration 106000, error = 4.46964e-12
+Completed iteration 107000, error = 3.79004e-12
+Completed iteration 108000, error = 3.21378e-12
+Completed iteration 109000, error = 2.72514e-12
+Completed iteration 110000, error = 2.3108e-12
+Completed iteration 111000, error = 1.95945e-12
+Completed iteration 112000, error = 1.66153e-12
+Completed iteration 113000, error = 1.4089e-12
+Completed iteration 114000, error = 1.19468e-12
+Completed iteration 115000, error = 1.01304e-12
+Converged on iteration 115079
+
+... finished
+After 115079 iterations, the error is 9.99926e-13
+Time for 115079 iterations was 1.57715 seconds
+Each iteration took 1.37049e-05 seconds
+
+
+Writing data files ...
+... done!
+
+Written gnuplot script 'cfd.plt'
+... finished
+Scale Factor = 4, iterations = 200000, tolerance= 1e-12
+Irrotational flow
+Running CFD on 128 x 384 grid using 16 process(es) 
+
+Starting main loop...
+
+Completed iteration 1000, error = 0.00114293
+Completed iteration 2000, error = 0.000589617
+Completed iteration 3000, error = 0.000375816
+Completed iteration 4000, error = 0.000263339
+Completed iteration 5000, error = 0.000194276
+Completed iteration 6000, error = 0.000147793
+Completed iteration 7000, error = 0.000114691
+Completed iteration 8000, error = 9.02506e-05
+Completed iteration 9000, error = 7.1759e-05
+Completed iteration 10000, error = 5.75209e-05
+Completed iteration 11000, error = 4.64115e-05
+Completed iteration 12000, error = 3.76521e-05
+Completed iteration 13000, error = 3.06868e-05
+Completed iteration 14000, error = 2.5109e-05
+Completed iteration 15000, error = 2.06155e-05
+Completed iteration 16000, error = 1.6977e-05
+Completed iteration 17000, error = 1.40179e-05
+Completed iteration 18000, error = 1.16019e-05
+Completed iteration 19000, error = 9.62265e-06
+Completed iteration 20000, error = 7.99627e-06
+Completed iteration 21000, error = 6.65622e-06
+Completed iteration 22000, error = 5.54943e-06
+Completed iteration 23000, error = 4.63327e-06
+Completed iteration 24000, error = 3.8734e-06
+Completed iteration 25000, error = 3.24202e-06
+Completed iteration 26000, error = 2.71652e-06
+Completed iteration 27000, error = 2.27849e-06
+Completed iteration 28000, error = 1.91285e-06
+Completed iteration 29000, error = 1.60725e-06
+Completed iteration 30000, error = 1.35153e-06
+Completed iteration 31000, error = 1.13731e-06
+Completed iteration 32000, error = 9.57671e-07
+Completed iteration 33000, error = 8.06898e-07
+Completed iteration 34000, error = 6.8024e-07
+Completed iteration 35000, error = 5.73757e-07
+Completed iteration 36000, error = 4.84169e-07
+Completed iteration 37000, error = 4.08745e-07
+Completed iteration 38000, error = 3.45206e-07
+Completed iteration 39000, error = 2.9165e-07
+Completed iteration 40000, error = 2.46483e-07
+Completed iteration 41000, error = 2.08374e-07
+Completed iteration 42000, error = 1.76206e-07
+Completed iteration 43000, error = 1.49041e-07
+Completed iteration 44000, error = 1.26093e-07
+Completed iteration 45000, error = 1.067e-07
+Completed iteration 46000, error = 9.03073e-08
+Completed iteration 47000, error = 7.64462e-08
+Completed iteration 48000, error = 6.47229e-08
+Completed iteration 49000, error = 5.48052e-08
+Completed iteration 50000, error = 4.64133e-08
+Completed iteration 51000, error = 3.9311e-08
+Completed iteration 52000, error = 3.32991e-08
+Completed iteration 53000, error = 2.82094e-08
+Completed iteration 54000, error = 2.38998e-08
+Completed iteration 55000, error = 2.02502e-08
+Completed iteration 56000, error = 1.71592e-08
+Completed iteration 57000, error = 1.45409e-08
+Completed iteration 58000, error = 1.23229e-08
+Completed iteration 59000, error = 1.04438e-08
+Completed iteration 60000, error = 8.85169e-09
+Completed iteration 61000, error = 7.50262e-09
+Completed iteration 62000, error = 6.35942e-09
+Completed iteration 63000, error = 5.39061e-09
+Completed iteration 64000, error = 4.56954e-09
+Completed iteration 65000, error = 3.87365e-09
+Completed iteration 66000, error = 3.28383e-09
+Completed iteration 67000, error = 2.78388e-09
+Completed iteration 68000, error = 2.36011e-09
+Completed iteration 69000, error = 2.00088e-09
+Completed iteration 70000, error = 1.69636e-09
+Completed iteration 71000, error = 1.43821e-09
+Completed iteration 72000, error = 1.21937e-09
+Completed iteration 73000, error = 1.03384e-09
+Completed iteration 74000, error = 8.76544e-10
+Completed iteration 75000, error = 7.43192e-10
+Completed iteration 76000, error = 6.30134e-10
+Completed iteration 77000, error = 5.3428e-10
+Completed iteration 78000, error = 4.53011e-10
+Completed iteration 79000, error = 3.84106e-10
+Completed iteration 80000, error = 3.25684e-10
+Completed iteration 81000, error = 2.7615e-10
+Completed iteration 82000, error = 2.34151e-10
+Completed iteration 83000, error = 1.98541e-10
+Completed iteration 84000, error = 1.68347e-10
+Completed iteration 85000, error = 1.42745e-10
+Completed iteration 86000, error = 1.21037e-10
+Completed iteration 87000, error = 1.02631e-10
+Completed iteration 88000, error = 8.70244e-11
+Completed iteration 89000, error = 7.3791e-11
+Completed iteration 90000, error = 6.25701e-11
+Completed iteration 91000, error = 5.30556e-11
+Completed iteration 92000, error = 4.4988e-11
+Completed iteration 93000, error = 3.81473e-11
+Completed iteration 94000, error = 3.23467e-11
+Completed iteration 95000, error = 2.74283e-11
+Completed iteration 96000, error = 2.32577e-11
+Completed iteration 97000, error = 1.97213e-11
+Completed iteration 98000, error = 1.67226e-11
+Completed iteration 99000, error = 1.41799e-11
+Completed iteration 100000, error = 1.20239e-11
+Completed iteration 101000, error = 1.01957e-11
+Completed iteration 102000, error = 8.64542e-12
+Completed iteration 103000, error = 7.3309e-12
+Completed iteration 104000, error = 6.21625e-12
+Completed iteration 105000, error = 5.27109e-12
+Completed iteration 106000, error = 4.46964e-12
+Completed iteration 107000, error = 3.79004e-12
+Completed iteration 108000, error = 3.21378e-12
+Completed iteration 109000, error = 2.72514e-12
+Completed iteration 110000, error = 2.3108e-12
+Completed iteration 111000, error = 1.95945e-12
+Completed iteration 112000, error = 1.66153e-12
+Completed iteration 113000, error = 1.4089e-12
+Completed iteration 114000, error = 1.19468e-12
+Completed iteration 115000, error = 1.01304e-12
+Converged on iteration 115079
+
+... finished
+After 115079 iterations, the error is 9.99926e-13
+Time for 115079 iterations was 1.81987 seconds
+Each iteration took 1.58141e-05 seconds
+
+
+Writing data files ...
+... done!
+
+Written gnuplot script 'cfd.plt'
+... finished

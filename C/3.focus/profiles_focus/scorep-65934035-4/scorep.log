@@ -1,0 +1,41 @@
+S=C=A=N: Wed Dec  2 15:52:44 2026: Collect start
+/usr/bin/srun --cpu-bind=cores --cpus-per-task=2 -n 4 ./exe 4 20000
+Scale Factor = 4, iterations = 20000, tolerance= 1e-12
+Irrotational flow
+Running CFD on 128 x 384 grid using 4 process(es) 
+
+Starting main loop...
+
+Completed iteration 1000, error = 0.00114293
+Completed iteration 2000, error = 0.000589617
+Completed iteration 3000, error = 0.000375816
+Completed iteration 4000, error = 0.000263339
+Completed iteration 5000, error = 0.000194276
+Completed iteration 6000, error = 0.000147793
+Completed iteration 7000, error = 0.000114691
+Completed iteration 8000, error = 9.02506e-05
+Completed iteration 9000, error = 7.1759e-05
+Completed iteration 10000, error = 5.75209e-05
+Completed iteration 11000, error = 4.64115e-05
+Completed iteration 12000, error = 3.76521e-05
+Completed iteration 13000, error = 3.06868e-05
+Completed iteration 14000, error = 2.5109e-05
+Completed iteration 15000, error = 2.06155e-05
+Completed iteration 16000, error = 1.6977e-05
+Completed iteration 17000, error = 1.40179e-05
+Completed iteration 18000, error = 1.16019e-05
+Completed iteration 19000, error = 9.62265e-06
+Completed iteration 20000, error = 7.99627e-06
+
+... finished
+After 20000 iterations, the error is 7.99627e-06
+Time for 20000 iterations was 0.386306 seconds
+Each iteration took 1.93153e-05 seconds
+
+
+Writing data files ...
+... done!
+
+Written gnuplot script 'cfd.plt'
+... finished
+S=C=A=N: Wed Dec  2 15:52:46 2026: Collect done (status=0) 2s
